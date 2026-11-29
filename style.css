@@ -521,6 +521,8 @@ section{
 }
 .social-links {
  flex-direction: column;
+ justify-content: center ;
+ align-items: center;
 }
 
 }
