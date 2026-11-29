@@ -515,14 +515,12 @@ section{
 .footer-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 2.5rem;
-  padding: 2.5rem;
+  padding: 5px;
   border-bottom: 1px solid var(--border-color);
 }
 .social-links {
  flex-direction: column;
- justify-content: center ;
- align-items: center;
+
 }
 
 }
